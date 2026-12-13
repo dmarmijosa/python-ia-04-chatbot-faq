@@ -1,0 +1,38 @@
+[
+  {
+    "id": "horarios",
+    "question": "¿Cuáles son los horarios de apertura?",
+    "keywords": ["horario", "abren", "cierran", "hora", "abre", "cierra", "cierre"],
+    "answer": "En esta biblioteca ficticia, abrimos de lunes a viernes de 9:00 a 19:00."
+  },
+  {
+    "id": "prestamo",
+    "question": "¿Cómo renovar un préstamo de libros?",
+    "keywords": ["renovar", "renuevo", "préstamo", "libro", "libros", "prórroga"],
+    "answer": "En la demo puedes ampliar un préstamo una vez desde el catálogo, si el libro no está reservado."
+  },
+  {
+    "id": "impresion",
+    "question": "¿Dónde imprimir documentos?",
+    "keywords": ["impresión", "impresora", "imprimo", "imprimir", "documento", "papel"],
+    "answer": "La impresora de la demo está junto al mostrador de informática."
+  },
+  {
+    "id": "wifi",
+    "question": "¿Cómo conectarme a internet por wifi?",
+    "keywords": ["red", "inalámbrica", "conectar", "conexión", "wifi", "internet"],
+    "answer": "En la demo la red se llama Biblioteca-Demo. Pide las instrucciones al personal."
+  },
+  {
+    "id": "salas",
+    "question": "¿Cómo reservar una sala de estudio?",
+    "keywords": ["reserva", "reservar", "sala", "espacio", "estudio", "grupo"],
+    "answer": "En la demo puedes reservar una sala de estudio en el mostrador por hasta dos horas."
+  },
+  {
+    "id": "carnet",
+    "question": "¿Cómo sacar el carné de la biblioteca?",
+    "keywords": ["carnet", "carné", "tarjeta", "alta", "socio", "inscripción"],
+    "answer": "En la demo el carné de biblioteca es gratuito y se solicita en el mostrador."
+  }
+]
