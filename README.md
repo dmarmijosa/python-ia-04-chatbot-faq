@@ -1,5 +1,8 @@
 # Chatbot local de preguntas frecuentes
 
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3670A0?logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![Pruebas con unittest](https://img.shields.io/badge/Pruebas-unittest-5B6472)](https://docs.python.org/3/library/unittest.html)
+
 Pregunta en español por los servicios de una **biblioteca ficticia**. El bot
 busca entre seis preguntas frecuentes y devuelve una respuesta escrita de
 antemano. Cuando faltan coincidencias o hay empate, prefiere abstenerse.
